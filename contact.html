@@ -1,0 +1,370 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Us | Divaish & Co.</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Special+Elite&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+
+        /* CONTACT PAGE HEADER */
+
+        body.contact-page header.site-header {
+            display: flex !important;
+            flex-direction: row !important;
+            justify-content: space-between !important;
+            align-items: center !important;
+            padding: 22px 7% !important;
+            background: #251725 !important;
+            width: 100%;
+            box-sizing: border-box;
+        }
+
+        body.contact-page header.site-header .logo {
+            order: 1 !important;
+            margin: 0 !important;
+            font-family: 'Playfair Display', serif !important;
+            font-size: 27px !important;
+            font-weight: 700 !important;
+            color: #e9c894 !important;
+            letter-spacing: 2px !important;
+            white-space: nowrap;
+        }
+
+        body.contact-page header.site-header nav {
+            order: 2 !important;
+            display: flex !important;
+            flex-direction: row !important;
+            align-items: center !important;
+            justify-content: flex-end !important;
+            gap: 25px !important;
+            margin-left: auto !important;
+        }
+
+        body.contact-page header.site-header nav a {
+            color: #e9c894 !important;
+            font-family: 'Special Elite', cursive !important;
+            font-size: 14px !important;
+            text-decoration: none !important;
+            transition: 0.3s ease;
+        }
+
+        body.contact-page header.site-header nav a:hover,
+        body.contact-page header.site-header nav a.active {
+            color: #fff1e5 !important;
+        }
+
+        /* BACK TO HOME BUTTON */
+
+        body.contact-page .back-home-container {
+            padding: 20px 7%;
+            background: #251725;
+        }
+
+        body.contact-page .back-home {
+            display: inline-block;
+            padding: 12px 23px;
+            background: linear-gradient(135deg, #8e526d, #54283f);
+            color: #fff4e8;
+            font-family: 'Special Elite', cursive;
+            font-size: 13px;
+            text-decoration: none;
+            border: 1px solid #d6ad78;
+            border-radius: 30px;
+            letter-spacing: 1px;
+            transition: all 0.3s ease;
+        }
+
+        body.contact-page .back-home:hover {
+            background: #d6ad78;
+            color: #321b2b;
+            transform: translateY(-3px);
+        }
+
+        /* FORM BUTTON */
+
+        body.contact-page .submit-button {
+            cursor: pointer;
+            border: 1px solid #d6ad78;
+            transition: 0.3s ease;
+        }
+
+        body.contact-page .submit-button:hover {
+            transform: translateY(-3px);
+        }
+
+        /* THANK YOU MESSAGE */
+
+        body.contact-page .form-success {
+            display: none;
+            margin-top: 25px;
+            padding: 18px;
+            background: #253d32;
+            color: #ffffff;
+            border: 1px solid #d6ad78;
+            border-radius: 8px;
+            font-family: 'Special Elite', cursive;
+            text-align: center;
+            line-height: 1.7;
+        }
+
+        /* MOBILE HEADER */
+
+        @media (max-width: 700px) {
+
+            body.contact-page header.site-header {
+                flex-direction: column !important;
+                gap: 18px !important;
+            }
+
+            body.contact-page header.site-header .logo {
+                order: 1 !important;
+            }
+
+            body.contact-page header.site-header nav {
+                order: 2 !important;
+                margin-left: 0 !important;
+                flex-wrap: wrap !important;
+                justify-content: center !important;
+                gap: 15px !important;
+            }
+
+            body.contact-page .back-home-container {
+                text-align: center;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body class="contact-page">
+
+    <!-- HEADER -->
+
+    <header class="site-header">
+
+        <div class="logo">DIVAISH & CO.</div>
+
+        <nav>
+            <a href="index.html">HOME</a>
+            <a href="founders.html">FOUNDERS</a>
+            <a href="more.html">MORE INFO</a>
+            <a href="contact.html" class="active">CONTACT</a>
+        </nav>
+
+    </header>
+
+    <!-- BACK TO HOME -->
+
+    <div class="back-home-container">
+        <a href="index.html" class="back-home">← BACK TO HOME</a>
+    </div>
+
+    <!-- HERO -->
+
+    <section class="contact-hero">
+
+        <p class="contact-eyebrow">✦ WE'D LOVE TO HEAR FROM YOU ✦</p>
+
+        <h1>Let's Talk.</h1>
+
+        <p>
+            Have a question, an idea, or simply wish to get in touch?
+            Our doors are always open.
+        </p>
+
+        <a href="#contact-form" class="contact-button">
+            SEND US A MESSAGE ↓
+        </a>
+
+        <span class="contact-decoration">D&C</span>
+
+    </section>
+
+    <!-- INTRODUCTION -->
+
+    <section class="contact-intro">
+
+        <p class="contact-eyebrow">A CONNECTION BEGINS HERE</p>
+
+        <h2>Every Conversation Matters.</h2>
+
+        <p>
+            Whether you have something to ask, something to share,
+            or something exciting in mind, we'd be delighted to
+            hear from you. Drop us a message!
+        </p>
+
+    </section>
+
+    <!-- CONTACT CARDS -->
+
+    <section class="contact-options">
+
+        <div class="contact-card">
+            <span>✉</span>
+            <h3>GET IN TOUCH</h3>
+            <p>Have something on your mind? We'd love to hear it.</p>
+        </div>
+
+        <div class="contact-card">
+            <span>✧</span>
+            <h3>SHARE AN IDEA</h3>
+            <p>Have a creative thought? There's always room for new ideas.</p>
+        </div>
+
+        <div class="contact-card">
+            <span>♡</span>
+            <h3>CONNECT WITH US</h3>
+            <p>We believe every meaningful connection starts somewhere.</p>
+        </div>
+
+    </section>
+
+    <!-- CONTACT FORM -->
+
+    <section class="contact-form-section" id="contact-form">
+
+        <div class="form-heading">
+
+            <p class="contact-eyebrow">YOUR WORDS, OUR ATTENTION</p>
+
+            <h2>Write to Us.</h2>
+
+            <p>Fill in the details below and leave us a message.</p>
+
+        </div>
+
+        <!-- JAVASCRIPT MESSAGE FORM -->
+
+        <form id="messageForm">
+
+            <div class="form-row">
+
+                <div class="form-group">
+
+                    <label for="name">YOUR NAME</label>
+
+                    <input
+                        type="text"
+                        id="name"
+                        name="name"
+                        placeholder="Enter your name"
+                        required
+                    >
+
+                </div>
+
+                <div class="form-group">
+
+                    <label for="email">EMAIL ADDRESS</label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="Enter your email"
+                        required
+                    >
+
+                </div>
+
+            </div>
+
+            <div class="form-group">
+
+                <label for="subject">SUBJECT</label>
+
+                <input
+                    type="text"
+                    id="subject"
+                    name="subject"
+                    placeholder="What is this about?"
+                    required
+                >
+
+            </div>
+
+            <div class="form-group">
+
+                <label for="message">YOUR MESSAGE</label>
+
+                <textarea
+                    id="message"
+                    name="message"
+                    rows="7"
+                    placeholder="Write your message here..."
+                    required
+                ></textarea>
+
+            </div>
+
+            <button type="submit" class="submit-button">
+                SEND MESSAGE ✦
+            </button>
+
+            <p id="form-response" class="form-success" role="status"></p>
+
+        </form>
+
+    </section>
+
+    <!-- CLOSING -->
+
+    <section class="contact-closing">
+
+        <p class="contact-eyebrow">UNTIL WE HEAR FROM YOU...</p>
+
+        <h2>Thank You for Stopping By.</h2>
+
+        <p>
+            Every message, thought and interaction is appreciated.
+            We look forward to connecting with you!
+        </p>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer class="contact-footer">
+
+        <h3>DIVAISH & CO.</h3>
+
+        <p>Two minds. One vision. Endless possibilities.</p>
+
+        <small>© 2026 Divaish & Co. All rights reserved.</small>
+
+    </footer>
+
+    <!-- JAVASCRIPT -->
+
+    <script>
+
+        document.getElementById("messageForm").addEventListener("submit", function(event) {
+
+            event.preventDefault();
+
+            const response = document.getElementById("form-response");
+
+            response.textContent =
+                "Thank you for reaching out to Divaish & Co.! We appreciate your message.";
+
+            response.style.display = "block";
+
+            this.reset();
+
+        });
+
+    </script>
+
+</body>
+</html>

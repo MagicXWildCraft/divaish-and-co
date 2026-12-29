@@ -1,0 +1,496 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>More Info | Divaish & Co.</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Special+Elite&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: #171923;
+            color: #ffffff;
+            font-family: 'Special Elite', monospace;
+        }
+
+        /* HEADER */
+
+        header {
+            background: #252b35;
+            color: #ffffff;
+            padding: 23px 7%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            border-bottom: 2px solid #c7a06c;
+        }
+
+        header h2 {
+            color: #ffffff;
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 25px;
+            letter-spacing: 3px;
+        }
+
+        nav {
+            display: flex;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 13px;
+            transition: 0.3s;
+        }
+
+        nav a:hover,
+        nav a.active {
+            color: #ffd58a;
+        }
+
+        /* BACK TO HOME BUTTON */
+
+        .back-home-container {
+            padding: 20px 7%;
+            background: #171923;
+        }
+
+        .back-home {
+            display: inline-block;
+            padding: 12px 23px;
+            background: linear-gradient(135deg, #8e526d, #54283f);
+            color: #fff4e8;
+            font-family: 'Special Elite', monospace;
+            font-size: 13px;
+            text-decoration: none;
+            border: 1px solid #d6ad78;
+            border-radius: 30px;
+            letter-spacing: 1px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+            transition: all 0.3s ease;
+        }
+
+        .back-home:hover {
+            background: #d6ad78;
+            color: #321b2b;
+            transform: translateY(-3px);
+            box-shadow: 0 7px 18px rgba(0,0,0,0.25);
+        }
+
+        /* HERO */
+
+        .more-hero {
+            min-height: 65vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 60px 20px;
+            background: #343c50;
+        }
+
+        .more-hero .eyebrow {
+            color: #ffe0a8;
+            font-size: 13px;
+            letter-spacing: 5px;
+            margin-bottom: 30px;
+        }
+
+        .more-hero h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(40px, 8vw, 75px);
+            letter-spacing: 4px;
+            color: #ffffff;
+        }
+
+        .more-hero p {
+            color: #ffffff;
+            margin-top: 25px;
+            letter-spacing: 2px;
+        }
+
+        /* INTRODUCTION */
+
+        .more-intro {
+            text-align: center;
+            padding: 85px 20px;
+            background: #fff4e8;
+            color: #252b35;
+        }
+
+        .more-intro h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 32px;
+            margin-bottom: 25px;
+            color: #252b35;
+        }
+
+        .more-intro p {
+            max-width: 700px;
+            margin: auto;
+            color: #333333;
+            line-height: 2;
+            font-size: 16px;
+        }
+
+        /* INFORMATION CARDS */
+
+        .more-cards {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            padding: 75px 20px 90px;
+            background: #171923;
+        }
+
+        .more-card {
+            width: 290px;
+            padding: 40px 25px;
+            background: #30394d;
+            border: 1px solid #a9b6ce;
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+
+        .more-card:hover {
+            transform: translateY(-7px);
+            border-color: #ffd58a;
+            background: #3d4961;
+        }
+
+        .more-card .number {
+            color: #ffe0a8;
+            font-size: 12px;
+            letter-spacing: 3px;
+            margin-bottom: 25px;
+        }
+
+        .more-card h3 {
+            font-family: 'Playfair Display', serif;
+            margin-bottom: 20px;
+            font-size: 20px;
+            color: #ffffff;
+        }
+
+        .more-card p {
+            color: #ffffff;
+            font-size: 14px;
+            line-height: 1.9;
+        }
+
+        /* PHILOSOPHY */
+
+        .philosophy {
+            text-align: center;
+            padding: 90px 20px;
+            background: #f0d9bd;
+            color: #252b35;
+        }
+
+        .philosophy h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 30px;
+            margin-bottom: 25px;
+            color: #252b35;
+        }
+
+        .philosophy p {
+            max-width: 650px;
+            margin: auto;
+            color: #333333;
+            line-height: 2;
+            font-size: 16px;
+        }
+
+        /* CLOSING */
+
+        .more-closing {
+            text-align: center;
+            padding: 85px 20px;
+            background: #252b35;
+        }
+
+        .more-closing h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 27px;
+            margin-bottom: 20px;
+            color: #ffffff;
+        }
+
+        .more-closing p {
+            color: #ffffff;
+        }
+
+        .more-closing a {
+            display: inline-block;
+            margin-top: 30px;
+            padding: 14px 28px;
+            border: 2px solid #ffe0a8;
+            color: #ffffff;
+            background: #343c50;
+            text-decoration: none;
+            font-size: 12px;
+            letter-spacing: 2px;
+            transition: 0.3s;
+        }
+
+        .more-closing a:hover {
+            background: #ffe0a8;
+            color: #252b35;
+        }
+
+        /* FOOTER */
+
+        .home-footer {
+            text-align: center;
+            padding: 35px 20px;
+            background: #11131a;
+            border-top: 1px solid #777777;
+        }
+
+        .home-footer h3 {
+            font-family: 'Playfair Display', serif;
+            letter-spacing: 4px;
+            margin-bottom: 15px;
+            color: #ffffff;
+        }
+
+        .home-footer p {
+            color: #ffffff;
+            font-size: 12px;
+        }
+
+        .home-footer .copyright {
+            margin-top: 20px;
+            color: #ffffff;
+        }
+
+        /* MOBILE */
+
+        @media (max-width: 600px) {
+
+            header {
+                justify-content: center;
+                text-align: center;
+            }
+
+            nav {
+                justify-content: center;
+                gap: 15px;
+            }
+
+            .more-hero h1 {
+                letter-spacing: 2px;
+            }
+
+            .more-intro h2 {
+                font-size: 25px;
+            }
+
+            .more-card {
+                width: 100%;
+                max-width: 350px;
+            }
+
+            .back-home-container {
+                text-align: center;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header>
+
+        <h2 class="logo">DIVAISH & CO.</h2>
+
+        <nav>
+            <a href="index.html">HOME</a>
+            <a href="founders.html">FOUNDERS</a>
+            <a href="more.html" class="active">EXPLORE</a>
+            <a href="contact.html">CONTACT</a>
+        </nav>
+
+    </header>
+
+    <!-- BACK TO HOME BUTTON -->
+
+    <div class="back-home-container">
+        <a href="index.html" class="back-home">
+            ← BACK TO HOME
+        </a>
+    </div>
+
+    <!-- HERO -->
+
+    <main>
+
+        <section class="more-hero">
+
+            <p class="eyebrow">02 — BEHIND THE NAME</p>
+
+            <h1>MORE ABOUT US.</h1>
+
+            <p>There's a story behind every vision.</p>
+
+        </section>
+
+        <!-- INTRODUCTION -->
+
+        <section class="more-intro">
+
+            <h2>Beyond The Beginning.</h2>
+
+            <p>
+                Divaish & Co. is more than just a name.
+
+                It represents a shared vision, the excitement
+                of new beginnings and the determination to
+                create something meaningful.
+
+                We believe that every idea has potential
+                and every journey has something to teach us.
+            </p>
+
+        </section>
+
+        <!-- OUR VALUES -->
+
+        <section class="more-cards">
+
+            <div class="more-card">
+
+                <p class="number">01 — CREATIVITY</p>
+
+                <h3>Think Differently.</h3>
+
+                <p>
+                    We believe in originality, imagination
+                    and looking at possibilities from
+                    different perspectives.
+                </p>
+
+            </div>
+
+            <div class="more-card">
+
+                <p class="number">02 — AMBITION</p>
+
+                <h3>Dream Bigger.</h3>
+
+                <p>
+                    Every great achievement begins
+                    with an idea and the courage
+                    to pursue it.
+                </p>
+
+            </div>
+
+            <div class="more-card">
+
+                <p class="number">03 — TEAMWORK</p>
+
+                <h3>Build Together.</h3>
+
+                <p>
+                    Different perspectives, shared
+                    responsibilities and a common
+                    vision make collaboration special.
+                </p>
+
+            </div>
+
+            <div class="more-card">
+
+                <p class="number">04 — GROWTH</p>
+
+                <h3>Keep Evolving.</h3>
+
+                <p>
+                    We value learning, improving
+                    and embracing every opportunity
+                    to become better.
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- PHILOSOPHY -->
+
+        <section class="philosophy">
+
+            <h2>What We Believe.</h2>
+
+            <p>
+                We believe that beginnings do not have
+                to be perfect.
+
+                What matters is having the courage
+                to start, the patience to grow and
+                the determination to keep going.
+            </p>
+
+        </section>
+
+        <!-- CLOSING -->
+
+        <section class="more-closing">
+
+            <h2>And This Is Only The Beginning.</h2>
+
+            <p>There's so much more waiting to be created.</p>
+
+            <a href="founders.html">MEET THE FOUNDERS</a>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+
+    <footer class="home-footer">
+
+        <h3>DIVAISH & CO.</h3>
+
+        <p>IDEAS. AMBITION. COLLABORATION.</p>
+
+        <p class="copyright">
+            © 2026 Divaish & Co. All Rights Reserved.
+        </p>
+
+    </footer>
+
+</body>
+
+</html>

@@ -1,0 +1,393 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Divaish & Co. | Welcome</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Special+Elite&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+
+        /* ============================= */
+        /* HOMEPAGE HEADER               */
+        /* ============================= */
+
+        body.home-page header.site-header {
+            display: flex !important;
+            flex-direction: row !important;
+            justify-content: space-between !important;
+            align-items: center !important;
+            width: 100%;
+            padding: 22px 7% !important;
+            box-sizing: border-box;
+        }
+
+        body.home-page header.site-header .logo {
+            order: 1 !important;
+            margin: 0 !important;
+            font-family: 'Playfair Display', serif !important;
+            font-size: 27px !important;
+            font-weight: 700 !important;
+            color: #e9c894 !important;
+            letter-spacing: 2px !important;
+            white-space: nowrap;
+        }
+
+        body.home-page header.site-header nav {
+            order: 2 !important;
+            display: flex !important;
+            flex-direction: row !important;
+            align-items: center !important;
+            justify-content: flex-end !important;
+            gap: 25px !important;
+            margin-left: auto !important;
+        }
+
+        body.home-page header.site-header nav a {
+            color: #e9c894 !important;
+            font-family: 'Special Elite', cursive !important;
+            font-size: 14px !important;
+            text-decoration: none !important;
+            transition: 0.3s ease;
+        }
+
+        body.home-page header.site-header nav a:hover,
+        body.home-page header.site-header nav a.active {
+            color: #fff1e5 !important;
+        }
+
+
+        /* ============================= */
+        /* MOBILE HEADER                 */
+        /* ============================= */
+
+        @media (max-width: 700px) {
+
+            body.home-page header.site-header {
+                flex-direction: column !important;
+                gap: 18px !important;
+            }
+
+            body.home-page header.site-header nav {
+                margin-left: 0 !important;
+                flex-wrap: wrap !important;
+                justify-content: center !important;
+                gap: 15px !important;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body class="home-page">
+
+
+    <!-- HEADER -->
+
+    <header class="site-header">
+
+        <div class="logo">DIVAISH & CO.</div>
+
+        <nav>
+            <a href="index.html" class="active">HOME</a>
+            <a href="founders.html">FOUNDERS</a>
+            <a href="more.html">MORE INFO</a>
+            <a href="contact.html">CONTACT</a>
+        </nav>
+
+    </header>
+
+
+    <!-- HERO -->
+
+    <section class="home-hero">
+
+        <div class="hero-decoration hero-star">✦</div>
+        <div class="hero-decoration hero-flower">✧</div>
+
+        <p class="home-eyebrow">✦ WELCOME TO OUR WORLD ✦</p>
+
+        <h1>DIVAISH <span>&</span> CO.</h1>
+
+        <div class="home-gold-line"></div>
+
+        <h2>Where Ideas Become Possibilities.</h2>
+
+        <p class="home-description">
+            Two minds. One vision. Endless possibilities.
+            Discover the people, passion and ideas behind
+            Divaish & Co.
+        </p>
+
+        <div class="home-buttons">
+
+            <a href="founders.html" class="home-primary-button">
+                MEET OUR FOUNDERS
+            </a>
+
+            <a href="more.html" class="home-secondary-button">
+                DISCOVER MORE
+            </a>
+
+        </div>
+
+        <div class="scroll-note">SCROLL TO EXPLORE ↓</div>
+
+    </section>
+
+
+    <!-- INTRODUCTION -->
+
+    <section class="home-introduction">
+
+        <div class="intro-side-decoration">D&C</div>
+
+        <p class="home-eyebrow dark-eyebrow">
+            A NAME. A VISION. A BEGINNING.
+        </p>
+
+        <h2>Welcome to <span>Divaish & Co.</span></h2>
+
+        <p>
+            Every remarkable journey begins somewhere.
+            Ours began with an idea, a shared ambition and
+            the excitement of creating something meaningful.
+
+            Divaish & Co. is a space for creativity, collaboration
+            and growth — a place where ideas are encouraged
+            and possibilities are explored.
+        </p>
+
+        <a href="more.html" class="home-text-link">
+            GET TO KNOW US <span>→</span>
+        </a>
+
+    </section>
+
+
+    <!-- VALUES -->
+
+    <section class="home-values">
+
+        <div class="home-section-heading">
+
+            <p class="home-eyebrow">WHAT DEFINES US</p>
+
+            <h2>More Than Just a Name.</h2>
+
+            <p>THE IDEAS AND VALUES BEHIND OUR JOURNEY</p>
+
+        </div>
+
+
+        <div class="home-value-grid">
+
+            <div class="home-value-card card-rose">
+                <span>✧</span>
+                <h3>CREATIVITY</h3>
+                <p>
+                    Thinking beyond the ordinary and
+                    embracing fresh perspectives.
+                </p>
+            </div>
+
+            <div class="home-value-card card-gold">
+                <span>✦</span>
+                <h3>AMBITION</h3>
+                <p>
+                    Having the courage to dream,
+                    learn and aim higher.
+                </p>
+            </div>
+
+            <div class="home-value-card card-green">
+                <span>♡</span>
+                <h3>TEAMWORK</h3>
+                <p>
+                    Bringing different strengths together
+                    to build something special.
+                </p>
+            </div>
+
+            <div class="home-value-card card-plum">
+                <span>✿</span>
+                <h3>GROWTH</h3>
+                <p>
+                    Learning from experiences and
+                    becoming better with every step.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOUNDERS FEATURE -->
+
+    <section class="home-founders">
+
+        <div class="founders-feature-content">
+
+            <p class="home-eyebrow">THE PEOPLE BEHIND THE NAME</p>
+
+            <h2>Two Minds.<br><span>One Shared Vision.</span></h2>
+
+            <p>
+                Every idea has people behind it.
+                Meet the two individuals whose shared
+                vision brought Divaish & Co. to life.
+            </p>
+
+            <a href="founders.html" class="home-primary-button">
+                MEET THE FOUNDERS →
+            </a>
+
+        </div>
+
+
+        <div class="founders-feature-art">
+
+            <div class="founders-circle">
+                <span>D</span>
+                <span class="ampersand">&</span>
+                <span>C</span>
+            </div>
+
+            <p>EST. WITH A VISION</p>
+
+        </div>
+
+    </section>
+
+
+    <!-- QUOTE -->
+
+    <section class="home-quote">
+
+        <span class="quote-symbol">“</span>
+
+        <h2>
+            Great things begin with
+            <span>small ideas</span> and the courage
+            to pursue them.
+        </h2>
+
+        <div class="home-gold-line"></div>
+
+        <p>THE DIVAISH & CO. PHILOSOPHY</p>
+
+    </section>
+
+
+    <!-- EXPLORE -->
+
+    <section class="home-explore">
+
+        <div class="home-section-heading">
+
+            <p class="home-eyebrow dark-eyebrow">TAKE A CLOSER LOOK</p>
+
+            <h2>Explore Our World.</h2>
+
+        </div>
+
+
+        <div class="home-explore-grid">
+
+            <a href="founders.html" class="explore-card explore-one">
+
+                <span>01</span>
+
+                <h3>OUR FOUNDERS</h3>
+
+                <p>Discover the people behind Divaish & Co.</p>
+
+                <b>EXPLORE →</b>
+
+            </a>
+
+
+            <a href="more.html" class="explore-card explore-two">
+
+                <span>02</span>
+
+                <h3>MORE ABOUT US</h3>
+
+                <p>Learn about our ideas, values and vision.</p>
+
+                <b>DISCOVER →</b>
+
+            </a>
+
+
+            <a href="contact.html" class="explore-card explore-three">
+
+                <span>03</span>
+
+                <h3>CONTACT US</h3>
+
+                <p>Have something to say? We'd love to hear it.</p>
+
+                <b>CONNECT →</b>
+
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- CLOSING -->
+
+    <section class="home-closing">
+
+        <p class="home-eyebrow">EVERY JOURNEY HAS A BEGINNING</p>
+
+        <h2>And This Is Ours.</h2>
+
+        <p>
+            Thank you for being here.
+            We're glad you found your way to Divaish & Co.
+        </p>
+
+        <a href="contact.html" class="home-primary-button">
+            GET IN TOUCH
+        </a>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer class="home-footer">
+
+        <h3>DIVAISH & CO.</h3>
+
+        <p>Two minds. One vision. Endless possibilities.</p>
+
+        <div class="footer-links">
+
+            <a href="index.html">HOME</a>
+            <a href="founders.html">FOUNDERS</a>
+            <a href="more.html">MORE INFO</a>
+            <a href="contact.html">CONTACT</a>
+
+        </div>
+
+        <small>© 2026 Divaish & Co. All rights reserved.</small>
+
+    </footer>
+
+
+</body>
+</html>
