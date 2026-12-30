@@ -244,9 +244,9 @@
 
         </div>
 
-        <!-- JAVASCRIPT MESSAGE FORM -->
+        <!-- FORMSPREE CONTACT FORM -->
 
-        <form id="messageForm">
+        <form id="messageForm" action="https://formspree.io/f/xvkrypzd" method="POST">
 
             <div class="form-row">
 
@@ -349,18 +349,56 @@
 
     <script>
 
-        document.getElementById("messageForm").addEventListener("submit", function(event) {
+        document.getElementById("messageForm").addEventListener("submit", async function(event) {
 
             event.preventDefault();
 
+            const form = this;
             const response = document.getElementById("form-response");
+            const submitButton = form.querySelector(".submit-button");
 
-            response.textContent =
-                "Thank you for reaching out to Divaish & Co.! We appreciate your message.";
+            submitButton.disabled = true;
 
-            response.style.display = "block";
+            try {
 
-            this.reset();
+                const result = await fetch(form.action, {
+                    method: "POST",
+                    body: new FormData(form),
+                    headers: {
+                        "Accept": "application/json"
+                    }
+                });
+
+                if (result.ok) {
+
+                    response.textContent =
+                        "Thank you for reaching out to Divaish & Co.! We appreciate your message.";
+
+                    response.style.display = "block";
+
+                    form.reset();
+
+                } else {
+
+                    response.textContent =
+                        "Something went wrong. Please try again.";
+
+                    response.style.display = "block";
+
+                }
+
+            } catch (error) {
+
+                response.textContent =
+                    "Unable to send your message. Please check your internet connection and try again.";
+
+                response.style.display = "block";
+
+            } finally {
+
+                submitButton.disabled = false;
+
+            }
 
         });
 
